@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated data file (each user should have their own)
+expenses.json
+
+# Editor/OS files
+.vscode/
+.DS_Store

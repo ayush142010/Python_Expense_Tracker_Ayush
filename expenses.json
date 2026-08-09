@@ -1,0 +1,12 @@
+{
+    "expenses": [
+        {
+            "id": 1,
+            "date": "2026-09-08",
+            "category": "Food",
+            "description": "Bati chokha",
+            "amount": 100.0
+        }
+    ],
+    "next_id": 2
+}
